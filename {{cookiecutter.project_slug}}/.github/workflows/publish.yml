@@ -1,6 +1,10 @@
 name: Publish to PyPI
 
 on:
+  # Trigger on GitHub release
+  release:
+    types: [published]
+
   # Manual trigger for testing
   workflow_dispatch:
     inputs:
@@ -12,10 +16,6 @@ on:
         options:
           - testpypi
           - pypi
-
-  # Automatic trigger on release
-  release:
-    types: [published]
 
 jobs:
   build:
