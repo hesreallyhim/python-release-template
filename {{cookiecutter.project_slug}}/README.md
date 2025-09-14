@@ -1,5 +1,9 @@
 # {{cookiecutter.project_name}}
 
+[![PyPI version](https://badge.fury.io/py/{{cookiecutter.project_slug}}.svg)](https://pypi.org/project/{{cookiecutter.project_slug}}/)
+[![Python versions](https://img.shields.io/pypi/pyversions/{{cookiecutter.project_slug}}.svg)](https://pypi.org/project/{{cookiecutter.project_slug}}/)
+[![License: {{cookiecutter.license}}](https://img.shields.io/badge/License-{{cookiecutter.license}}-blue.svg)](LICENSE)
+
 {{cookiecutter.project_description}}
 
 ## Installation
@@ -27,10 +31,33 @@ cd {{cookiecutter.project_slug}}
 make install-dev
 ```
 
+### Available Commands
+
+```bash
+make help         # Show all available commands
+make format       # Format code with black and ruff
+make lint         # Run linting checks
+make type-check   # Run type checking with mypy
+make test         # Run tests with pytest
+make test-cov     # Run tests with coverage report
+make check        # Run all quality checks (lint, type-check, test)
+make build        # Build distribution packages
+make clean        # Clean up build artifacts
+```
+
+For the full list of commands, run `make help`.
+
 ## Testing
 
 ```bash
+# Run tests
 make test
+
+# Run tests with coverage
+make test-cov
+
+# Run all quality checks
+make check
 ```
 
 ## License
